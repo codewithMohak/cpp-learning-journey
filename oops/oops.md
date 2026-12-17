@@ -35,5 +35,9 @@ This * in pointer is called as **Deferencing operator**
 -> **Copy Constructor**
 Special Constructor default used to copy properties of one object into another.
 
+**Shallow & Deep Copy**
 
+-> A **shallow** copy is an object copies all the members values from one object to another .
+
+-> A **deep** copy, on the other hand , not only copies the member values but also makes copies of any dynamically allocated memory that the members point to.
 
